@@ -201,5 +201,23 @@
     "fonts": {
       "family": "Geist"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/introduction/api-keys",
+      "destination": "/api-keys"
+    },
+    {
+      "source": "/api-reference/link-management/create-url",
+      "destination": "/api-reference/url-shortening/create-shortened-url"
+    },
+    {
+      "source": "/api-reference/url-shortening/update-shortened-url",
+      "destination": "/api-reference/link-management/update-url"
+    },
+    {
+      "source": "/api-reference/url-shortening/shorten-long-urls",
+      "destination": "/api-reference/shorten-url"
+    }
+  ]
 }
